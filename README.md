@@ -1,6 +1,6 @@
 # 🏭 GraphMind AI (Mock POC)
 
-GraphMind AI is a mock proof-of-concept that demonstrates how industrial shop floor knowledge can be captured, structured, and queried using an AI-driven approach.
+GraphMind AI is a mock proof-of-concept that demonstrates how knowledge can be captured, structured, and queried using an AI-driven approach.
 
 The system simulates:
 - Converting documentation into a structured knowledge graph  
